@@ -2,10 +2,10 @@
 // TYPING ANIMATION
 // =====================================================================
 const roles = [
-    'Offensive Security Learner',
-    'Penetration Tester (in training)',
-    'CTF Player & Bug Hunter',
-    'Red Team Enthusiast'
+    'Linux & DevOps Enthusiast',
+    'Infrastructure Automation Learner',
+    'Building Reliable Systems',
+    'Python Automation Developer'
 ];
 
 let roleIndex = 0, charIndex = 0, isDeleting = false, typingSpeed = 100;
